@@ -1,1 +1,2 @@
 This message is written using git
+This message is added afterwards.
